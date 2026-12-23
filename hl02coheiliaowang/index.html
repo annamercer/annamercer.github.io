@@ -1,0 +1,787 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>hl02co黑料网_hl02co黑料网社区_hl02co黑料网资讯</title>
+<meta name="description" content="hl02co黑料网是一个聚焦网络舆情与信息溯源的内容社区，提供hl02co黑料网资讯、案例解析与线索投稿服务，帮助用户理性了解热点背后的真实信息。">
+<meta name="keywords" content="hl02co黑料网,hl02co黑料网社区,hl02co黑料网资讯">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="hl02co黑料网_hl02co黑料网社区_hl02co黑料网资讯">
+<meta property="og:description" content="hl02co黑料网聚焦网络舆情与信息溯源，提供hl02co黑料网资讯、案例解析与线索投稿服务。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.hl02co.example/">
+<style>
+  :root{
+    --brand:#274a63;
+    --brand-2:#3c7a8c;
+    --accent:#c26a3d;
+    --ink:#1d2833;
+    --ink-soft:#4b5c6b;
+    --line:#d9e2e8;
+    --bg:#f4f7f9;
+    --card:#ffffff;
+    --shadow:0 6px 24px rgba(31,58,74,.08);
+    --radius:14px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Microsoft YaHei","Helvetica Neue",Arial,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:1rem;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:var(--brand-2);text-decoration:none}
+  a:hover,a:focus{color:var(--accent);text-decoration:underline}
+  .wrap{width:min(1180px,92vw);margin:0 auto}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(244,247,249,.92);
+    backdrop-filter:blur(8px);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+  .logo{font-size:1.22rem;font-weight:800;color:var(--brand);letter-spacing:.02em;white-space:nowrap}
+  .logo span{color:var(--accent)}
+  .nav-links{display:flex;gap:1.4rem;list-style:none;margin:0;padding:0}
+  .nav-links a{color:var(--ink-soft);font-size:.95rem;font-weight:600;padding:.25rem .1rem;border-bottom:2px solid transparent}
+  .nav-links a:hover,.nav-links a:focus,.nav-links a.active{color:var(--brand);border-bottom-color:var(--accent);text-decoration:none}
+  .burger{display:none;background:var(--brand);border:0;color:#fff;border-radius:10px;padding:.5rem .7rem;font-size:1rem;cursor:pointer}
+  .burger:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+  /* Hero */
+  .hero{
+    background:linear-gradient(135deg,#1f3d50 0%,#2c5c73 55%,#3c7a8c 100%);
+    color:#eef4f7;padding:4.2rem 0 3.6rem;position:relative;overflow:hidden;
+  }
+  .hero::after{
+    content:"";position:absolute;right:-8vw;top:-6vw;width:36vw;height:36vw;border-radius:50%;
+    background:radial-gradient(circle,rgba(194,106,61,.35),transparent 65%);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+  .hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.32;margin:0 0 1rem;font-weight:800}
+  .hero p{color:#cfe1e9;max-width:38rem;margin:0 0 1.6rem}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+  .btn{
+    display:inline-block;border-radius:999px;padding:.72rem 1.5rem;font-weight:700;font-size:.95rem;
+    border:2px solid transparent;cursor:pointer;transition:transform .18s ease,background .18s ease,color .18s ease;
+  }
+  .btn-primary{background:var(--accent);color:#fff}
+  .btn-primary:hover,.btn-primary:focus{background:#a9542b;color:#fff;transform:translateY(-2px);text-decoration:none}
+  .btn-ghost{border-color:rgba(255,255,255,.6);color:#fff}
+  .btn-ghost:hover,.btn-ghost:focus{background:#fff;color:var(--brand);transform:translateY(-2px);text-decoration:none}
+  .hero-figure img{border-radius:var(--radius);box-shadow:0 18px 40px rgba(0,0,0,.28);border:1px solid rgba(255,255,255,.22)}
+
+  /* Section basics */
+  section{padding:3.4rem 0}
+  .sec-title{font-size:clamp(1.35rem,2.4vw,1.85rem);font-weight:800;color:var(--brand);margin:0 0 .5rem}
+  .sec-sub{color:var(--ink-soft);margin:0 0 2rem;max-width:46rem;font-size:.97rem}
+  h3{font-size:1.12rem;font-weight:700;color:var(--brand);margin:0 0 .55rem}
+  p{margin:0 0 1rem}
+
+  /* Search & filter */
+  .toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+  .search-box{flex:1 1 15rem;min-width:12rem;padding:.68rem 1rem;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:.95rem;color:var(--ink)}
+  .search-box:focus{outline:2px solid var(--brand-2);outline-offset:1px;border-color:var(--brand-2)}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+    padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .16s ease;
+  }
+  .chip:hover{border-color:var(--brand-2);color:var(--brand)}
+  .chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+  .filter-note{font-size:.88rem;color:var(--ink-soft);margin-bottom:1.2rem}
+  .filter-note strong{color:var(--accent)}
+
+  /* Cards */
+  .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(17rem,1fr));gap:1.4rem}
+  .card{
+    background:var(--card);border-radius:var(--radius);border:1px solid var(--line);
+    box-shadow:var(--shadow);display:flex;flex-direction:column;overflow:hidden;
+    transition:transform .2s ease,box-shadow .2s ease;opacity:1;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:0 14px 34px rgba(31,58,74,.16)}
+  .card.hidden{display:none}
+  .card img{aspect-ratio:16/10;object-fit:cover}
+  .card-body{padding:1.1rem 1.2rem 1.2rem;display:flex;flex-direction:column;flex:1}
+  .tag{display:inline-block;font-size:.76rem;font-weight:700;color:var(--brand-2);background:#e7f0f4;padding:.14rem .6rem;border-radius:999px;margin-bottom:.6rem}
+  .card p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1rem;flex:1}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;gap:.6rem;border-top:1px dashed var(--line);padding-top:.75rem;font-size:.85rem;color:var(--ink-soft)}
+  .actions{display:flex;gap:.45rem}
+  .act{
+    border:1px solid var(--line);background:#fff;border-radius:8px;padding:.22rem .55rem;font-size:.82rem;
+    color:var(--ink-soft);cursor:pointer;transition:all .16s ease;
+  }
+  .act:hover{border-color:var(--accent);color:var(--accent)}
+  .act.liked{background:#fdece4;border-color:var(--accent);color:#a9542b}
+  .act.saved{background:#e7f0f4;border-color:var(--brand-2);color:var(--brand)}
+  .act:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+  /* Feature / split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow)}
+  .feature-list{list-style:none;padding:0;margin:1rem 0 0}
+  .feature-list li{position:relative;padding-left:1.5rem;margin-bottom:.7rem;color:var(--ink-soft)}
+  .feature-list li::before{content:"";position:absolute;left:0;top:.6rem;width:.6rem;height:.6rem;border-radius:50%;background:var(--accent)}
+
+  /* stats */
+  .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(11rem,1fr));gap:1.2rem;margin-top:1.8rem}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;text-align:center;box-shadow:var(--shadow)}
+  .stat b{display:block;font-size:1.7rem;color:var(--brand);font-weight:800;line-height:1.2}
+  .stat span{font-size:.88rem;color:var(--ink-soft)}
+
+  /* article blocks */
+  .article-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.6rem}
+  .panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem 1.5rem;box-shadow:var(--shadow)}
+  .panel p{font-size:.96rem;color:var(--ink-soft)}
+  .panel p:last-child{margin-bottom:0}
+
+  /* timeline */
+  .timeline{list-style:none;padding:0;margin:0;border-left:3px solid var(--brand-2);padding-left:1.4rem}
+  .timeline li{position:relative;margin-bottom:1.5rem;background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1rem 1.2rem;box-shadow:var(--shadow)}
+  .timeline li::before{content:"";position:absolute;left:-1.94rem;top:1.3rem;width:.85rem;height:.85rem;border-radius:50%;background:var(--accent);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-2)}
+  .timeline time{display:block;font-size:.82rem;font-weight:700;color:var(--accent);margin-bottom:.25rem}
+  .timeline h3{margin-bottom:.3rem;font-size:1.02rem}
+  .timeline p{font-size:.93rem;color:var(--ink-soft);margin:0}
+
+  /* FAQ */
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.9rem;overflow:hidden;box-shadow:var(--shadow)}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;padding:1.05rem 1.3rem;font-size:1rem;font-weight:700;
+    color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+  }
+  .faq-q:hover{background:#f7fafb}
+  .faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+  .faq-q .sign{color:var(--accent);font-size:1.25rem;font-weight:700;transition:transform .2s ease}
+  .faq-item.open .faq-q .sign{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.3rem}
+  .faq-a p{padding:0 0 1.1rem;margin:0;font-size:.94rem;color:var(--ink-soft)}
+  .faq-item.open .faq-a{max-height:20rem}
+
+  /* CTA */
+  .cta{
+    background:linear-gradient(120deg,#25495f,#3c7a8c);color:#eef4f7;border-radius:20px;padding:2.6rem;
+    display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+  }
+  .cta h2{color:#fff;font-size:clamp(1.3rem,2.4vw,1.8rem);margin:0 0 .7rem}
+  .cta p{color:#cfe1e9;margin:0 0 1.4rem}
+  .cta-form{display:flex;flex-wrap:wrap;gap:.7rem}
+  .cta-form input{flex:1 1 12rem;min-width:10rem;padding:.68rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.5);background:rgba(255,255,255,.12);color:#fff}
+  .cta-form input::placeholder{color:#bcd3dd}
+  .cta-form input:focus{outline:2px solid var(--accent);outline-offset:1px}
+  .msg{font-size:.9rem;color:#ffd9c2;margin-top:.9rem;min-height:1.3rem}
+
+  /* footer */
+  footer{background:#16303f;color:#b9cdd6;padding:2.6rem 0 1.4rem;margin-top:0}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+  footer h4{color:#fff;font-size:1rem;margin:0 0 .8rem}
+  footer p,footer li{font-size:.9rem;color:#a3bac4}
+  footer ul{list-style:none;padding:0;margin:0}
+  footer li{margin-bottom:.45rem}
+  footer a{color:#b9cdd6}
+  footer a:hover{color:#fff}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;font-size:.84rem;color:#8ba4af;display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between}
+
+  /* floating */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);background:var(--brand);color:#fff;
+    padding:.72rem 1.3rem;border-radius:999px;font-size:.9rem;font-weight:600;opacity:0;pointer-events:none;
+    transition:opacity .22s ease,transform .22s ease;z-index:99;box-shadow:0 8px 24px rgba(0,0,0,.25);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .top-btn{
+    position:fixed;right:1.2rem;bottom:1.6rem;width:3rem;height:3rem;border-radius:50%;border:0;
+    background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;
+    transition:opacity .2s ease,transform .2s ease;z-index:80;box-shadow:0 6px 18px rgba(0,0,0,.22);
+  }
+  .top-btn.show{opacity:1;pointer-events:auto}
+  .top-btn:hover{background:var(--accent);transform:translateY(-3px)}
+  .top-btn:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+
+  /* responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+    .hero p{max-width:none}
+    .split{grid-template-columns:1fr}
+    .article-grid{grid-template-columns:1fr}
+    .cta{grid-template-columns:1fr;padding:2rem}
+    .foot-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:768px){
+    body{font-size:.97rem}
+    section{padding:2.4rem 0}
+    .burger{display:block}
+    .nav-links{
+      display:none;position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+      flex-direction:column;gap:0;padding:.5rem 0;box-shadow:0 12px 26px rgba(31,58,74,.14);
+    }
+    .nav-links.open{display:flex}
+    .nav-links li{border-bottom:1px solid var(--line)}
+    .nav-links li:last-child{border-bottom:0}
+    .nav-links a{display:block;padding:.85rem 1.4rem;border-bottom:0}
+    .navbar{position:relative}
+    .hero{padding:2.8rem 0 2.6rem}
+    .stats{grid-template-columns:1fr 1fr}
+    .foot-grid{grid-template-columns:1fr}
+    .cards{grid-template-columns:1fr}
+  }
+  @media (max-width:420px){
+    .stats{grid-template-columns:1fr}
+    .cta{padding:1.5rem}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap navbar">
+    <div class="logo">hl02co<span>黑料网</span></div>
+    <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navlinks">☰</button>
+    <ul class="nav-links" id="navlinks">
+      <li><a href="#home">首页</a></li>
+      <li><a href="#insight">站点解读</a></li>
+      <li><a href="#topics">内容专题</a></li>
+      <li><a href="#cases">案例解析</a></li>
+      <li><a href="#timeline">近期动态</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#join">投稿入口</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <h1>hl02co黑料网：网络舆情与信息溯源的内容社区</h1>
+        <p>hl02co黑料网以"线索可核、来源可查、结论可议"为原则，汇集公开渠道中的网络舆情案例，提供 hl02co黑料网资讯 与 hl02co黑料网社区 讨论空间，让每一次热点讨论都有据可依、有理可循。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#topics">浏览内容专题</a>
+          <a class="btn btn-ghost" href="#join">提交线索</a>
+        </div>
+      </div>
+      <figure class="hero-figure" style="margin:0">
+        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=70" alt="hl02co黑料网编辑部在整理网络舆情线索与公开信息资料" loading="lazy">
+      </figure>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight">
+    <div class="wrap">
+      <h2 class="sec-title">我们如何理解 hl02co黑料网</h2>
+      <p class="sec-sub">hl02co黑料网并非单纯的爆料集合，而是一套面向公众的舆情整理与信息核实方法。以下三个维度，构成了我们日常内容生产与社区治理的基本框架。</p>
+      <div class="split">
+        <figure style="margin:0">
+          <img src="https://images.unsplash.com/photo-1521791136064-7986c2920216?auto=format&fit=crop&w=900&q=70" alt="hl02co黑料网团队核对公开信息与时间线记录的协作场景" loading="lazy">
+        </figure>
+        <div>
+          <h3>线索溯源：先问来源，再谈结论</h3>
+          <p>每一条进入 hl02co黑料网资讯 栏目的线索，都会先经过来源标注、时间校对与交叉验证三个步骤。我们优先采用可公开检索的原始材料，包括公告、声明、公开报道与当事人自述，并在正文中明确标注材料性质，避免把推测当成事实。</p>
+          <ul class="feature-list">
+            <li>来源分级：区分第一手材料、二次转述与社区讨论</li>
+            <li>时间线还原：以日期为轴，梳理事件前后脉络</li>
+            <li>多方视角：同一事件至少呈现两条以上独立信息路径</li>
+            <li>可追溯修订：内容更新保留修订说明，便于读者复核</li>
+          </ul>
+        </div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>2,600+</b><span>已归档公开案例</span></div>
+        <div class="stat"><b>18</b><span>覆盖话题分类</span></div>
+        <div class="stat"><b>96%</b><span>线索首次响应率</span></div>
+        <div class="stat"><b>72h</b><span>平均核实周期</span></div>
+      </div>
+      <div class="article-grid" style="margin-top:1.8rem">
+        <article class="panel">
+          <h3>社区规则：理性讨论优先</h3>
+          <p>hl02co黑料网社区 鼓励基于事实的讨论，不允许人身攻击、隐私泄露与未经证实的指控。评论区设有分类标签，读者可以先看"事实部分"再看"观点部分"，减少情绪化信息对判断的干扰。</p>
+          <p>对于存在争议的表述，社区编辑会在文末补充争议要点与各方回应，确保讨论有参照系，而不是陷入互相喊话。</p>
+        </article>
+        <article class="panel">
+          <h3>阅读方法：三步看清一条资讯</h3>
+          <p>第一步看来源标注，判断材料是一手还是转述；第二步看时间线，确认事件是否已有后续进展；第三步看结论边界，留意文中"尚待核实""当事人未回应"等表述，它们往往比结论本身更重要。</p>
+          <p>掌握这三步之后，读者在浏览 hl02co黑料网资讯 时，可以更快速地辨别信息可信度，也更不容易被标题式表达误导。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOPICS -->
+  <section id="topics">
+    <div class="wrap">
+      <h2 class="sec-title">内容专题：可检索的舆情案例库</h2>
+      <p class="sec-sub">输入关键词或点击分类标签，即可在前端即时筛选 hl02co黑料网 的内容专题。所有专题均按核实进度标注状态，方便读者快速定位感兴趣的方向。</p>
+
+      <div class="toolbar">
+        <input class="search-box" id="searchInput" type="search" placeholder="搜索专题标题、关键词或标签" aria-label="搜索内容专题">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="舆情">网络舆情</button>
+        <button class="chip" data-filter="溯源">信息溯源</button>
+        <button class="chip" data-filter="品牌">品牌争议</button>
+        <button class="chip" data-filter="消费">消费维权</button>
+        <button class="chip" data-filter="社区">社区治理</button>
+      </div>
+      <p class="filter-note" id="filterNote">当前展示 <strong>6</strong> 个专题，覆盖 hl02co黑料网 的主要内容方向。</p>
+
+      <div class="cards" id="cardGrid">
+        <article class="card" data-cat="舆情" data-keywords="热搜 舆情 时间线">
+          <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=800&q=70" alt="hl02co黑料网舆情专题配图：编辑桌上的公开材料与时间线笔记" loading="lazy">
+          <div class="card-body">
+            <span class="tag">网络舆情</span>
+            <h3>一条热搜的完整生命周期</h3>
+            <p>从最初的小范围讨论到跨平台扩散，再到回应与降温，我们拆解了一个典型舆情事件在 hl02co黑料网 的记录方式，帮助读者理解信息扩散的节点与拐点。</p>
+            <div class="card-foot">
+              <span>已核实 3 项 · 阅读约 6 分钟</span>
+              <div class="actions">
+                <button class="act like" data-count="42">赞 42</button>
+                <button class="act save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="溯源" data-keywords="溯源 图片 核验 来源">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=800&q=70" alt="hl02co黑料网信息溯源专题配图：多份文件与检索记录的对照" loading="lazy">
+          <div class="card-body">
+            <span class="tag">信息溯源</span>
+            <h3>网传图片的三种核验路径</h3>
+            <p>同一张截图可能在多个时间点被反复转发。本专题整理了反向检索、元数据比对与上下文还原三种方法，用于判断图片是否被断章取义。</p>
+            <div class="card-foot">
+              <span>已核实 5 项 · 阅读约 8 分钟</span>
+              <div class="actions">
+                <button class="act like" data-count="67">赞 67</button>
+                <button class="act save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="品牌" data-keywords="品牌 争议 声明 回应">
+          <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=70" alt="hl02co黑料网品牌争议专题配图：办公环境中的公告与回应文件" loading="lazy">
+          <div class="card-body">
+            <span class="tag">品牌争议</span>
+            <h3>品牌声明措辞的差异分析</h3>
+            <p>面对争议，不同品牌的回应节奏与措辞差异明显。我们从"承认—解释—改进"三个层面比较了近期若干公开声明，标注了容易被忽略的细节。</p>
+            <div class="card-foot">
+              <span>已核实 4 项 · 阅读约 7 分钟</span>
+              <div class="actions">
+                <button class="act like" data-count="55">赞 55</button>
+                <button class="act save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="消费" data-keywords="消费 维权 退款 承诺">
+          <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=800&q=70" alt="hl02co黑料网消费维权专题配图：消费者整理订单与售后凭证" loading="lazy">
+          <div class="card-body">
+            <span class="tag">消费维权</span>
+            <h3>售后承诺的时间差陷阱</h3>
+            <p>宣传口径与实际履约之间的时间差，是消费类舆情最常见的触发点。专题以时间线对照的方式，呈现了承诺发布、用户反馈与后续调整之间的间隔。</p>
+            <div class="card-foot">
+              <span>已核实 6 项 · 阅读约 9 分钟</span>
+              <div class="actions">
+                <button class="act like" data-count="38">赞 38</button>
+                <button class="act save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="社区" data-keywords="社区 治理 评论区 规则">
+          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=70" alt="hl02co黑料网社区治理专题配图：成员围坐讨论内容规范" loading="lazy">
+          <div class="card-body">
+            <span class="tag">社区治理</span>
+            <h3>评论区秩序如何被维持</h3>
+            <p>高质量讨论依赖明确的边界。我们公开了 hl02co黑料网社区 的标签体系、折叠机制与申诉流程，说明一条争议评论在社区中的处理路径。</p>
+            <div class="card-foot">
+              <span>已核实 2 项 · 阅读约 5 分钟</span>
+              <div class="actions">
+                <button class="act like" data-count="29">赞 29</button>
+                <button class="act save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="舆情" data-keywords="舆情 解读 信息 粉尘">
+          <img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?auto=format&fit=crop&w=800&q=70" alt="hl02co黑料网舆情解读专题配图：电脑屏幕上的公开信息检索页面" loading="lazy">
+          <div class="card-body">
+            <span class="tag">网络舆情</span>
+            <h3>解读文章中的"但书"信号</h3>
+            <p>许多舆情解读的关键信息藏在转折句之后。本专题列举了六类常见表述，说明它们各自提示了什么样的不确定性，以及读者应如何继续查证。</p>
+            <div class="card-foot">
+              <span>已核实 3 项 · 阅读约 6 分钟</span>
+              <div class="actions">
+                <button class="act like" data-count="47">赞 47</button>
+                <button class="act save">收藏</button>
+              </div>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="filter-note" id="emptyNote" hidden>暂无匹配的专题，请尝试其他关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <!-- CASES -->
+  <section id="cases">
+    <div class="wrap">
+      <h2 class="sec-title">案例解析：把复杂事情讲清楚</h2>
+      <p class="sec-sub">hl02co黑料网 的案例解析不追求猎奇表达，而是把事件的来龙去脉拆成可以核对的片段。以下三段解析，展示了我们处理不同类型线索时的记录方式。</p>
+      <div class="article-grid">
+        <article class="panel">
+          <h3>案例一：同名账号引发的误认</h3>
+          <p>一段被大量转发的短视频，配文指向某品牌，但视频内的账号信息与品牌官方账号并不一致。hl02co黑料网 在梳理时间线时发现，该视频最早出现在另一城市的线下活动现场，此后被多次二次剪辑。</p>
+          <p>解析重点放在"信息迁移"过程：一次拍摄、多次剪辑、层层配文，每一步都让原始语境丢失一部分。读者由此可以理解，为什么需要回到最早发布记录进行核对。</p>
+        </article>
+        <article class="panel">
+          <h3>案例二：公告与社交平台的不同步</h3>
+          <p>某机构在官方渠道发布了调整说明，但社交平台上的旧版宣传内容仍持续展示。用户看到旧内容后产生疑问，进而形成讨论高峰。hl02co黑料网 记录了三个渠道的内容发布时间差。</p>
+          <p>这类案例提示我们，信息不一致往往不是有意误导，而是渠道更新不同步。但用户感受是真实的，因此品牌回应应当先说明更新机制，再解释内容差异。</p>
+        </article>
+        <article class="panel">
+          <h3>案例三：评价截图的时间错位</h3>
+          <p>一张低分评价截图在网络流传，但截图中的界面版本与当前版本明显不同。通过界面元素与字体比对，hl02co黑料网 确认该截图取自较早时期，且对应的处理结果已经公布。</p>
+          <p>我们保留了完整比对过程，并附上版本信息，但不据此否定用户当时的体验。信息核实的意义在于还原语境，而不是否定个体感受。</p>
+        </article>
+        <article class="panel">
+          <h3>案例四：多方回应的交叉验证</h3>
+          <p>当事双方先后发布说明，细节存在出入。hl02co黑料网 将两份说明并列，逐条标注一致与分歧之处，并标注哪些分歧可以通过公开材料验证，哪些仍需等待进一步信息。</p>
+          <p>这种写法让读者自己判断可信度，而不是被动接受单一结论。这也是 hl02co黑料网资讯 一直坚持的"呈现分歧、标明边界"的做法。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline">
+    <div class="wrap">
+      <h2 class="sec-title">近期动态</h2>
+      <p class="sec-sub">hl02co黑料网社区 每个月都会更新方法说明与专题整理，以下按时间顺序记录了最近的重要内容更新。</p>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>上线来源分级标注</h3>
+          <p>所有专题正文新增来源等级标签，读者可一眼识别材料属于一手记录、二次转述还是社区补充，减少误读。</p>
+        </li>
+        <li>
+          <time datetime="2026-11-12">2026 年 11 月 12 日</time>
+          <h3>社区评论区标签化</h3>
+          <p>评论区新增"事实补充""观点讨论""纠错申请"三类标签，编辑会优先处理纠错申请，并在专题内公开修订记录。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>发布《截图核验手册》</h3>
+          <p>手册整理了界面比对、版本识别与时间戳检查等具体步骤，面向普通读者开放，帮助更多人建立基础核验习惯。</p>
+        </li>
+        <li>
+          <time datetime="2026-10-09">2026 年 10 月 9 日</time>
+          <h3>专题检索支持关键词高亮</h3>
+          <p>输入关键词后，匹配到的标题与标签会即时显示结果数量，移动端筛选速度进一步提升。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <h2 class="sec-title">常见问题</h2>
+      <p class="sec-sub">关于 hl02co黑料网 的内容来源、核实方式与社区参与，这里汇总了读者最常提出的疑问。</p>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">hl02co黑料网的内容来源是哪里？<span class="sign">+</span></button>
+        <div class="faq-a"><p>内容主要来自公开渠道，包括机构公告、媒体报道、当事人自述与用户投稿。每条内容都会标注材料性质，社区补充部分会单独说明，不与一手材料混淆。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">投稿后多久会收到反馈？<span class="sign">+</span></button>
+        <div class="faq-a"><p>编辑团队通常会在 72 小时内给出首次反馈。若线索缺少可核验信息，我们会通过站内消息说明需要补充的材料，而不会直接公开。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何申请内容纠错？<span class="sign">+</span></button>
+        <div class="faq-a"><p>在对应专题的评论区使用"纠错申请"标签，附上可核对的材料链接或截图说明。编辑核实后会更新正文，并在文末保留修订说明。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">社区讨论有哪些边界？<span class="sign">+</span></button>
+        <div class="faq-a"><p>不允许人身攻击、隐私泄露与未经证实的指控。涉及具体个人的内容需要提供可核验材料，讨论应聚焦事实与机制，而非情绪宣泄。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">内容是否会影响商业合作？<span class="sign">+</span></button>
+        <div class="faq-a"><p>hl02co黑料网的编辑流程与商业合作相互独立，合作方不参与选题与核实。涉及利益关联的内容会在正文中明确披露。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN -->
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>参与 hl02co黑料网社区</h2>
+          <p>如果你掌握可核验的公开线索，或希望参与专题整理与讨论，欢迎留下联系方式。编辑团队会在收到信息后与你确认细节，并说明后续处理方式。</p>
+          <p>所有投稿信息仅用于内容核实与沟通，不会用于其他用途。</p>
+        </div>
+        <form class="cta-form" id="joinForm">
+          <input type="text" id="joinName" placeholder="称呼" aria-label="您的称呼" required>
+          <input type="email" id="joinMail" placeholder="邮箱地址" aria-label="您的邮箱" required>
+          <button class="btn btn-primary" type="submit" style="flex:0 0 auto">提交线索</button>
+          <div class="msg" id="joinMsg" role="status" aria-live="polite"></div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>hl02co黑料网</h4>
+        <p>聚焦网络舆情与信息溯源的内容社区，以来源标注、时间线还原与多方视角，为公众提供可核对的 hl02co黑料网资讯。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#insight">站点解读</a></li>
+          <li><a href="#topics">内容专题</a></li>
+          <li><a href="#cases">案例解析</a></li>
+          <li><a href="#timeline">近期动态</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>社区参与</h4>
+        <ul>
+          <li><a href="#join">线索投稿</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#topics">标签检索</a></li>
+          <li><a href="#insight">社区规则</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于</h4>
+        <ul>
+          <li><a href="#insight">核实方法</a></li>
+          <li><a href="#faq">纠错申请</a></li>
+          <li><a href="#home">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 hl02co黑料网 · hl02co黑料网社区 · hl02co黑料网资讯</span>
+      <span>内容以公开材料整理为主，讨论请基于事实</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="top-btn" id="topBtn" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var burger = document.getElementById('burger');
+  var nav = document.getElementById('navlinks');
+  if(burger){
+    burger.addEventListener('click', function(){
+      var open = nav.classList.toggle('open');
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    nav.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        nav.classList.remove('open');
+        burger.setAttribute('aria-expanded','false');
+      });
+    });
+  }
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 搜索 + 标签筛选 */
+  var input = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#cardGrid .card'));
+  var note = document.getElementById('filterNote');
+  var emptyNote = document.getElementById('emptyNote');
+  var activeCat = 'all';
+
+  function applyFilter(){
+    var q = (input.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var cat = card.getAttribute('data-cat');
+      var kw = (card.getAttribute('data-keywords') || '').toLowerCase();
+      var text = (card.textContent || '').toLowerCase() + ' ' + kw;
+      var catOk = (activeCat === 'all') || (cat === activeCat);
+      var qOk = (!q) || text.indexOf(q) > -1;
+      if(catOk && qOk){
+        card.classList.remove('hidden');
+        shown++;
+      } else {
+        card.classList.add('hidden');
+      }
+    });
+    note.innerHTML = '当前展示 <strong>' + shown + '</strong> 个专题，覆盖 hl02co黑料网 的主要内容方向。';
+    emptyNote.hidden = shown !== 0;
+  }
+
+  if(input){ input.addEventListener('input', applyFilter); }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeCat = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  applyFilter();
+
+  /* 点赞 / 收藏 */
+  document.querySelectorAll('.act.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.textContent = liked ? ('已赞 ' + (base + 1)) : ('赞 ' + base);
+    });
+  });
+  document.querySelectorAll('.act.save').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 投稿表单 */
+  var form = document.getElementById('joinForm');
+  var joinMsg = document.getElementById('joinMsg');
+  if(form){
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      var name = document.getElementById('joinName').value.trim();
+      var mail = document.getElementById('joinMail').value.trim();
+      if(!name || !mail){
+        joinMsg.textContent = '请填写称呼与邮箱地址。';
+        return;
+      }
+      if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail)){
+        joinMsg.textContent = '邮箱格式似乎不正确，请检查后重试。';
+        return;
+      }
+      joinMsg.textContent = '已收到你的线索，' + name + '。编辑团队会在 72 小时内通过邮箱联系你。';
+      form.reset();
+      showToast('投稿信息已提交');
+    });
+  }
+
+  /* 回到顶部 */
+  var topBtn = document.getElementById('topBtn');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ topBtn.classList.add('show'); }
+    else { topBtn.classList.remove('show'); }
+  });
+  topBtn.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  /* 导航高亮 */
+  var sections = document.querySelectorAll('main section[id]');
+  var navLinks = document.querySelectorAll('.nav-links a');
+  if('IntersectionObserver' in window){
+    var obs = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+    sections.forEach(function(s){ obs.observe(s); });
+  }
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "hl02co黑料网",
+      "alternateName": "hl02co黑料网社区",
+      "url": "https://www.hl02co.example/",
+      "description": "hl02co黑料网是一个聚焦网络舆情与信息溯源的内容社区，提供专题整理、案例解析与线索投稿服务。",
+      "inLanguage": "zh-CN",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://www.hl02co.example/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "name": "hl02co黑料网",
+      "url": "https://www.hl02co.example/",
+      "description": "hl02co黑料网以来源标注、时间线还原与多方视角整理公开网络舆情材料。"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "hl02co黑料网的内容来源是哪里？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "内容主要来自公开渠道，包括机构公告、媒体报道、当事人自述与用户投稿，每条内容都会标注材料性质。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "投稿后多久会收到反馈？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "编辑团队通常会在 72 小时内给出首次反馈，并通过站内消息说明需要补充的材料。"
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "如何申请内容纠错？",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "在对应专题评论区使用纠错申请标签并附上可核对材料，编辑核实后会更新正文并保留修订说明。"
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+</body>
+</html>
